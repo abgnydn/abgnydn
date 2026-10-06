@@ -1,9 +1,6 @@
 ## Ahmet Barış Günaydın
 
-Independent researcher and full-stack consultant. I write WGSL by hand and ship
-browser-native research artifacts — things you open in a tab, with no install,
-no server and no API key. Two Zenodo preprints; every artifact ships the code
-that measured it.
+Founding Engineer, Independent Researcher
 
 ### What I've built
 
