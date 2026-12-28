@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Ahmet Barış Günaydın — local-first software, browser AI and developer tools">
+  <defs>
+    <style>
+      .name { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, serif; fill: #2A2520; }
+      .domain { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; fill: #8A5A18; letter-spacing: 0.08em; }
+      .sub { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5C564F; }
+      .line { stroke: #7A6A8A; stroke-width: 1; fill: none; opacity: 0.45; }
+      .line-gold { stroke: #A06A1A; stroke-width: 1; fill: none; opacity: 0.55; }
+      .line-soft { stroke: #2A2520; stroke-width: 0.75; fill: none; opacity: 0.10; }
+      .dot { fill: #A06A1A; opacity: 0.75; }
+      .dot-v { fill: #7A6A8A; opacity: 0.65; }
+      .mark { stroke: #A06A1A; stroke-width: 1.2; fill: none; }
+      .mark-v { stroke: #7A6A8A; stroke-width: 1; fill: none; opacity: 0.75; }
+      .label { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace; fill: #6B5C86; font-size: 11px; letter-spacing: 0.18em; opacity: 0.9; }
+    </style>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAF7F2"/>
+      <stop offset="55%" style="stop-color:#F6F2EB"/>
+      <stop offset="100%" style="stop-color:#F5F1F6"/>
+    </linearGradient>
+    <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#2A2520" stroke-width="0.35" opacity="0.045"/>
+    </pattern>
+    <radialGradient id="glow" cx="18%" cy="45%" r="45%">
+      <stop offset="0%" style="stop-color:#D4A85A;stop-opacity:0.13"/>
+      <stop offset="100%" style="stop-color:#D4A85A;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="60%" r="35%">
+      <stop offset="0%" style="stop-color:#8B7AA8;stop-opacity:0.10"/>
+      <stop offset="100%" style="stop-color:#8B7AA8;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect width="1200" height="420" fill="url(#glow2)"/>
+
+  <!-- decorative frame lines -->
+  <line x1="64" y1="48" x2="280" y2="48" class="line-gold"/>
+  <line x1="64" y1="48" x2="64" y2="92" class="line-gold"/>
+  <line x1="1136" y1="372" x2="920" y2="372" class="line"/>
+  <line x1="1136" y1="372" x2="1136" y2="328" class="line"/>
+
+  <!-- subtle code/art linework right -->
+  <g opacity="0.55">
+    <path d="M 920 70 L 950 70 L 950 100 L 980 100 L 980 130 L 1040 130" class="line-soft"/>
+    <path d="M 1040 130 L 1040 160 L 1010 160 L 1010 190 L 1070 190" class="line-soft"/>
+    <circle cx="1040" cy="130" r="2.5" class="dot-v"/>
+    <circle cx="1010" cy="160" r="2" class="dot" opacity="0.5"/>
+    <path d="M 1085 250 L 1115 250 L 1115 280 L 1085 280 Z" class="line-soft"/>
+    <line x1="1100" y1="250" x2="1100" y2="235" class="line-soft"/>
+    <circle cx="1100" cy="232" r="2" class="dot-v"/>
+  </g>
+
+  <!-- abstract mark / monogram -->
+  <g transform="translate(64,118)">
+    <path d="M 0 0 L 0 52 L 18 52" class="mark"/>
+    <path d="M 46 0 L 46 52 L 28 52" class="mark"/>
+    <line x1="12" y1="14" x2="34" y2="14" class="mark-v"/>
+    <line x1="12" y1="26" x2="28" y2="26" class="mark-v"/>
+    <line x1="12" y1="38" x2="34" y2="38" class="mark-v"/>
+    <circle cx="38" cy="26" r="2" class="dot"/>
+    <line x1="56" y1="8" x2="72" y2="8" class="line-gold" opacity="0.7"/>
+    <line x1="64" y1="0" x2="64" y2="16" class="line-gold" opacity="0.7"/>
+    <circle cx="64" cy="8" r="1.5" class="dot"/>
+  </g>
+
+  <!-- small label -->
+  <text x="148" y="138" class="label">BUILDER · RESEARCHER</text>
+
+  <!-- name -->
+  <text x="148" y="196" class="name" font-size="64" letter-spacing="-0.01em">Ahmet Barış Günaydın</text>
+
+  <!-- gold rule -->
+  <line x1="150" y1="226" x2="430" y2="226" class="line-gold" opacity="0.8"/>
+  <circle cx="436" cy="226" r="2" class="dot"/>
+  <line x1="442" y1="226" x2="460" y2="226" class="line-gold" opacity="0.35"/>
+
+  <!-- domain focus -->
+  <text x="150" y="264" class="domain" font-size="20">local-first software, browser AI and developer tools</text>
+
+  <!-- subline -->
+  <text x="150" y="302" class="sub" font-size="16">Custom WebGPU systems, careful benchmarks, and tools that keep your work yours.</text>
+
+  <!-- bottom metadata line -->
+  <text x="150" y="352" class="label" fill="#5C564F" opacity="0.7">CHIANG MAI · UTC+7  /  OPEN SOURCE  /  DOI-ARCHIVED RESEARCH</text>
+
+  <!-- right side subtle vertical text accent -->
+  <g transform="translate(1132, 310) rotate(-90)">
+    <text class="label" font-size="10" fill="#A06A1A" opacity="0.4" letter-spacing="0.25em">CODE × CRAFT</text>
+  </g>
+</svg>
